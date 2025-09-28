@@ -1,0 +1,14 @@
+
+[package]
+name = "gaaius-ai-movevm"
+version = "0.1.0"
+edition = "2021"
+authors = ["GAAIUS MEGACHAIN Contributors"]
+description = "GAAIUS MEGACHAIN MoveVM: Modular, open-source, enterprise-grade Move virtual machine."
+license = "Apache-2.0"
+
+
+
+
+
+
